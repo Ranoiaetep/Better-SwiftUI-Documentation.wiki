@@ -1,1 +1,1 @@
-Welcome to the Better-SwiftUI-Documentation wiki!
+Welcome to the Better SwiftUI Documentation wiki!
